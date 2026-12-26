@@ -1,12 +1,14 @@
 {
   "manifest_version": 1,
   "name": "lang-zh",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "label": {
-    "en": "Simplified Chinese language pack"
+    "en": "Simplified Chinese language pack",
+    "zh": "简体中文语言包"
   },
   "description": {
-    "en": "The filex interface in Simplified Chinese (zh-Hans): file explorer, account menu, trash, shares, user settings and general settings. The rest of the admin panel and server mails follow English until later versions."
+    "en": "The filex interface in Simplified Chinese (zh-Hans): file explorer, account menu, trash, shares, user settings, general settings and notifications. The rest of the admin panel and server mails follow English until later versions.",
+    "zh": "filex 的简体中文界面（zh-Hans）：文件浏览器、账号菜单、回收站、共享、用户设置、常规设置和通知。管理面板的其余页面和邮件全文将在后续版本中补译。"
   },
   "homepage": "https://github.com/ZFKKKK/filex-lang-zh",
   "permissions": [],
@@ -2841,5 +2843,9 @@
       "viewer.zoom_out": "缩小",
       "viewer.zoom_reset": "重置缩放"
     }
-  }
+  },
+  "languages": [
+    "en",
+    "zh"
+  ]
 }
