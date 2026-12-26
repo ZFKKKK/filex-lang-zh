@@ -1,0 +1,3 @@
+connections.* admin keys: 2
+connections.advanced	"Manage storages"
+connections.subtitle	"How to reach this server from your own computer - mount it, or connect with an S3 client, over SFTP, or with the filex app."
