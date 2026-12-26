@@ -93,7 +93,7 @@
   "tagged.personal": "个人",
   "tagged.personalHelp": "只有你能看到这些",
   "tagged.resultsFor": "标有“{tag}”的文件",
-  "tagged.resultsForKind": "带有{kind}标签“{tag}”的文件",
+  "tagged.resultsForKind": "带有 {kind} 标签“{tag}”的文件",
   "tagged.selectTag": "选择一个标签以列出它的文件",
   "tagged.subtitle": "按标签浏览文件",
   "tagged.team": "团队",
