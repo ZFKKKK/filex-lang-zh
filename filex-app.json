@@ -8,7 +8,7 @@
   "description": {
     "en": "The filex file explorer interface in Simplified Chinese (zh-Hans). First batch: the whole file explorer and shared strings. Admin panel and server strings follow English until later versions."
   },
-  "homepage": "https://github.com/BRF-Tech/filex-lang-template",
+  "homepage": "https://github.com/ZFKKKK/filex-lang-zh",
   "permissions": [],
   "ui_locales": {
     "zh": {
