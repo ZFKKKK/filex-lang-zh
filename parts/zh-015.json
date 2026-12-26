@@ -1,0 +1,17 @@
+{
+  "explore.addStorage": "添加存储",
+  "explore.apiKeys": "API 密钥",
+  "explore.cols.mime": "类型",
+  "explore.cols.modified": "修改时间",
+  "explore.cols.name": "名称",
+  "explore.cols.size": "大小",
+  "explore.download": "下载",
+  "explore.empty": "此文件夹为空。",
+  "explore.gotoAdmin": "管理面板",
+  "explore.loading": "加载中…",
+  "explore.logout": "退出登录",
+  "explore.myAccount": "我的账号",
+  "explore.noStorage": "还没有配置存储。",
+  "explore.root": "根目录",
+  "explore.tagline": "文件管理器"
+}
