@@ -389,5 +389,6 @@
   "storeScreen.fields.requested": "申请时间",
   "storeScreen.state.installed": "已安装",
   "storeScreen.state.pending": "已申请",
-  "storeScreen.state.update": "已安装版本 {version}"
+  "storeScreen.state.update": "已安装版本 {version}",
+  "plugins.shaHint": "必填：URL 不能保证字节。filex 下载后校验，不匹配即拒绝。"
 }
