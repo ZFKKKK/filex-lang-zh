@@ -41,7 +41,7 @@
   "server.public.drop_zone_aria": "选择文件或拖放",
   "server.public.drop_zone_big": "把文件放到这里",
   "server.public.drop_zone_hint": "或点击选择",
-  "server.public.err_captcha_js_body": "此链接受人机验证保护，而验证在浏览器中进行。请在打开了 JavaScript 的浏览器里打开链接。",
+  "server.public.err_captcha_js_body": "此链接需要在浏览器中完成人机验证。请使用已启用 JavaScript 的浏览器打开链接。",
   "server.public.err_captcha_js_title": "需要 JavaScript",
   "server.public.err_drop_expired_body": "此上传链接已过期或已达上限。",
   "server.public.err_drop_expired_title": "已过期",
