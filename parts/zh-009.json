@@ -193,7 +193,7 @@
   "storages.fieldHelp.s3TotalTimeout": "从首次尝试开始计算的总时限（秒）。仅当剩余时间足够完成下一次尝试时才会重试。存储不可用时，上传或列出内容的请求会在此时限内报错。正在进行的传输不会中断。仅当总时限至少为单次尝试超时时间的两倍时，才会重试已超时的请求。",
   "storages.fieldHelp.sftpAuth": "密码和私钥必填其一。",
   "storages.fieldHelp.smbDomain": "仅用于 Windows 域账号。NAS 留空。",
-  "storages.fieldHelp.smbRoot": "共享内的子文件夹。整个共享请留空。",
+  "storages.fieldHelp.smbRoot": "共享内的子文件夹，必填。filex 不挂载共享根目录，如需挂载共享中的全部文件夹，请使用“一次挂载多个文件夹”。",
   "storages.fieldHelp.smbShare": "只要共享名，不带服务器：`media`，不是 `\\\\nas\\media`。",
   "storages.fieldHelp.tls": "纯 FTP 明文发送凭据：只要服务器支持就应启用。",
   "storages.fieldHelp.totalTimeout": "从首次尝试开始计算的总时限（秒）。仅当剩余时间足够完成下一次尝试时才会重试。服务器不可用时，系统会在此时限内报错。正在进行的传输不会中断。仅当总时限至少为单次尝试超时时间的两倍时，才会重试已超时的请求。",

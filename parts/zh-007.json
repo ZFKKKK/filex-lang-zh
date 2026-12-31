@@ -155,7 +155,7 @@
   "notifications.prefs.desktopHandled": "桌面应用会自行显示这些通知",
   "notifications.prefs.enableBrowser": "允许通知",
   "notifications.prefs.inApp": "应用内铃铛",
-  "notifications.prefs.inAppHint": "关闭会清空你的铃铛。记录不会停止：管理员仍能看到每个事件。",
+  "notifications.prefs.inAppHint": "关闭后，通知中心仅保留账号新设备的通知。所有事件仍会被记录，管理员仍可查看。",
   "notifications.prefs.iosHomeScreen": "在 iPhone 或 iPad 上，通知只在添加到主屏幕的 {name} 里可用（iOS 16.4 或更高），浏览器标签页中不行。",
   "notifications.prefs.movedToSettings": "你自己的通知设置（铃铛、浏览器弹窗、哪些事件）在用户设置里。",
   "notifications.prefs.openSettings": "打开我的通知设置",

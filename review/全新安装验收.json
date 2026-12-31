@@ -1,0 +1,22 @@
+{
+  "health": 200,
+  "login": 200,
+  "dryRun": 200,
+  "install": 201,
+  "runtimeVersion": "0.76.0",
+  "kind": "language_pack",
+  "version": "0.7.1",
+  "enabled": true,
+  "permissions": [],
+  "languages": [
+    {
+      "code": "zh",
+      "keys": 9880,
+      "translated": 9880,
+      "unknown": 0,
+      "total": 9880,
+      "percent": 100,
+      "rtl": false
+    }
+  ]
+}

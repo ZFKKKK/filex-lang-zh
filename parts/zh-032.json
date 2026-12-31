@@ -68,7 +68,7 @@
   "authProviders.fieldHints.ca_pem": "为目录证书签名的私有 CA，原样粘贴。留空使用系统的受信任根。",
   "authProviders.fieldHints.email_domain": "填 corp.example 时，账号 alex 以 alex{'@'}corp.example 登录。留空使用此实例为操作系统账号选择的地址。请在首次登录前选好。",
   "authProviders.fieldHints.email_domains": "只有这些域可以通过它登录或从它获得账号（如 partner.com）。留空为任意。",
-  "authProviders.fieldHints.group_attr": "用户记录中列出所属用户组的属性。Active Directory 和 lldap 使用 memberOf。",
+  "authProviders.fieldHints.group_attr": "用户记录中列出所属用户组的属性。留空时使用 Active Directory 和 lldap 常用的 memberOf；设为 off 时不读取。",
   "authProviders.fieldHints.group_base_dn": "搜索用户组的位置。留空使用基础 DN。",
   "authProviders.fieldHints.group_filter": "仅当用户记录不包含所属用户组时，才需通过搜索查找。%s 代表用户的 DN，%u 代表登录名，例如 (member=%s)。",
   "authProviders.fieldHints.max_concurrent": "1 到 64 的整数；更多的会被要求稍后再试。",

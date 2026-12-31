@@ -1,6 +1,6 @@
 {
   "newAccounts.title": "新账号",
-  "newAccounts.lead": "设置 filex 自动开通账号时的默认配置。适用于在登录页注册的账号，以及首次通过 SSO、LDAP、Windows 或 Linux 账号、反向代理请求头登录时开通的账号。管理员创建或邀请的账号不受影响。",
+  "newAccounts.lead": "设置 filex 自动开通账号时的初始配置：包括登录页注册，以及通过 SSO、LDAP、Windows 或 Linux 账号、反向代理请求头首次登录。管理员创建或邀请的账号不使用这些设置，但存储配额除外：“添加用户”表单将从此处填入配额，管理员可在表单中修改。",
   "newAccounts.saved": "新账号设置已保存",
   "newAccounts.signup.title": "登录页上的注册",
   "newAccounts.signup.enabled": "允许用户注册",

@@ -103,7 +103,7 @@
   "nav.hint.myTenant": "你所在租户的登录与域名",
   "nav.hint.notifications": "通知及其送达方式",
   "nav.hint.plugins": "存储插件、应用和默认应用",
-  "nav.hint.protection": "回收站、版本、链接有效期、草稿、防病毒",
+  "nav.hint.protection": "回收站、版本、链接有效期、草稿、损坏文件、防病毒",
   "nav.hint.queue": "后台任务、进度与重试",
   "nav.hint.replica": "按规则把文件复制到另一处",
   "nav.hint.roles": "有名字的权限集合",

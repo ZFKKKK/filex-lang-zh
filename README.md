@@ -1,4 +1,19 @@
-# filex language pack template
+# Filex 简体中文语言包
+
+适配 [Filex v0.76.0](https://github.com/BRF-Tech/filex/releases/tag/v0.76.0)，语言包版本 **0.7.1**。涵盖文件浏览器、管理面板、移动端、桌面端及服务器消息；适用中文词条 9,880/9,880，校验 0 错误、0 警告。
+
+## 安装与更新
+
+- 新安装：在 Filex 管理面板的“插件 → 应用 → 安装应用”中选择 GitHub 仓库，填写 `ZFKKKK/filex-lang-zh`，分支使用 `main`；或下载并上传 [filex-app.json](filex-app.json)。
+- GitHub 分支安装的旧版：在应用中检查更新并审核、确认升级至 0.7.1。
+- 从本地文件安装的旧版：通过现有语言包的升级入口手动上传新版 `filex-app.json`，无需重复安装。
+- 在账号设置中选择简体中文。
+
+[增量审校与验收记录](review/审校说明.md)；[术语表](术语表.md)。仅语言包，无新增运行权限。已在隔离的 Filex v0.76.0 实例验证安装、升级与语言目录加载。
+
+---
+
+## Language pack maintenance (upstream template)
 
 Translate [filex](https://github.com/BRF-Tech/filex) — the self-hosted file
 manager — into your language, and ship it as a **language pack** any filex
@@ -238,7 +253,7 @@ scripts/validate.mjs               the validator (the same one filex's own tests
 .github/workflows/validate.yml     CI
 ```
 
-The catalogue here is for **filex v0.74.2**. Every filex release attaches its
+The catalogue here is for **filex v0.76.0**. Every filex release attaches its
 own (`filex-catalogue-en.json`), and every running server serves it at
 `/admin/i18n/filex-catalogue-en.json`.
 
@@ -246,3 +261,15 @@ own (`filex-catalogue-en.json`), and every running server serves it at
 
 [MIT](LICENSE). Translations you write are yours; licensing them under MIT too
 lets every filex server use them.
+
+### Simplified Chinese v0.7.1
+
+The reference catalogue is filex v0.76.0 (9,880 applicable Chinese keys).
+The earlier translation review is preserved. The new/changed strings were
+checked against the official English catalogue and accompanying context.
+A subset of the new strings was adapted from the MIT-licensed
+[chengjie/filex-lang-zh v0.3.0](https://github.com/chengjie/filex-lang-zh/releases/tag/v0.3.0)
+(v0.75.0 English matched by key and text; see the retained
+[license](notices/chengjie-filex-lang-zh-v0.3.0-LICENSE.txt)).
+The native app plural rules use the matching v0.76.0 upstream validator.
+Static validation does not establish that every interface has been tested on a running installation.

@@ -13,8 +13,8 @@
     "next": "node scripts/pack.mjs next",
     "build": "node scripts/pack.mjs build",
     "sync": "node scripts/pack.mjs sync",
-    "validate": "node scripts/pack.mjs build --check && node scripts/validate.mjs filex-app.json",
-    "check": "node scripts/pack.mjs build --check && node scripts/validate.mjs filex-app.json"
+    "validate": "node scripts/pack.mjs build --check && node scripts/validate.mjs filex-app.json --complete --plurals && node scripts/check-parts.mjs",
+    "check": "node scripts/pack.mjs build --check && node scripts/validate.mjs filex-app.json --complete --plurals && node scripts/check-parts.mjs"
   },
   "devDependencies": {
     "@intlify/message-compiler": "9.14.5"

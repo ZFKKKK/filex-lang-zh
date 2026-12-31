@@ -81,7 +81,7 @@
   "permissions.items.admin.monitor.label": "监视",
   "permissions.items.admin.monitor.hint": "仪表盘、用量、同步历史和任务队列，只读。",
   "permissions.items.admin.audit.label": "阅读审计日志",
-  "permissions.items.admin.audit.hint": "查看审计日志。",
+  "permissions.items.admin.audit.hint": "查看审计日志和文件活动记录。",
   "permissions.apps.hint": "已安装的应用提供的权限，可按角色或个人授予或撤销。",
   "permissions.apps.default": "默认",
   "permissions.apps.defaultAllowed": "默认（允许）",
